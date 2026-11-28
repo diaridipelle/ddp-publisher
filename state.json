@@ -853,6 +853,13 @@
       "format": "reel",
       "content": "CH10",
       "info": "ig media 18118194800334303"
+    },
+    "T228|instagram|storia|CH10": {
+      "at": "2026-11-28T17:17:17",
+      "platform": "instagram",
+      "format": "storia",
+      "content": "CH10",
+      "info": "ig media 18121033663796943"
     }
   },
   "failed": {
