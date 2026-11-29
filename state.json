@@ -860,6 +860,13 @@
       "format": "storia",
       "content": "CH10",
       "info": "ig media 18121033663796943"
+    },
+    "T230|instagram|carosello|CH10": {
+      "at": "2026-11-29T23:42:37",
+      "platform": "instagram",
+      "format": "carosello",
+      "content": "CH10",
+      "info": "ig media 17997397860098189"
     }
   },
   "failed": {
