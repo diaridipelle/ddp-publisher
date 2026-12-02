@@ -881,6 +881,13 @@
       "format": "storia",
       "content": "EXTRA",
       "info": "ig media 18104279882548046"
+    },
+    "T237|instagram|carosello|EXTRA": {
+      "at": "2026-12-02T14:54:04",
+      "platform": "instagram",
+      "format": "carosello",
+      "content": "EXTRA",
+      "info": "ig media 18144520102633166"
     }
   },
   "failed": {
