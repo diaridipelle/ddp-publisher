@@ -874,6 +874,13 @@
       "format": "reel",
       "content": "EXTRA",
       "info": "ig media 18092808881705779"
+    },
+    "T235|instagram|storia|EXTRA": {
+      "at": "2026-12-02T06:25:30",
+      "platform": "instagram",
+      "format": "storia",
+      "content": "EXTRA",
+      "info": "ig media 18104279882548046"
     }
   },
   "failed": {
